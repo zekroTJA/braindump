@@ -1,0 +1,10 @@
+{
+  "auto_commit": false,
+  "auto_commit_delay": 300,
+  "auto_sync": true,
+  "icon": {
+    "kind": "emoji",
+    "value": "🧠"
+  },
+  "trash_days": 30
+}
