@@ -1,4 +1,10 @@
-Commonly, [[Docker]] Images are labeled with Image Labels according to the [OCI Image Spec](https://specs.opencontainers.org/image-spec/annotations/)(or [on GitHub](https://github.com/opencontainers/image-spec/blob/main/annotations.md)).
+---
+title: ""
+tags: []
+updated: 2026-12-28T13:33:25Z
+---
+
+Commonly, [[Development/DevOps/Docker/docker-2]] Images are labeled with Image Labels according to the [OCI Image Spec](https://specs.opencontainers.org/image-spec/annotations/)(or [on GitHub](https://github.com/opencontainers/image-spec/blob/main/annotations.md)).
 
 ### Example
 

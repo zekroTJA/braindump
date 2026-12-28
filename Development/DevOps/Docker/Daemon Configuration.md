@@ -1,3 +1,10 @@
+---
+title: Daemon Configuration
+tags: []
+created: 2026-12-28T13:44:29Z
+updated: 2026-12-28T13:44:46Z
+---
+
 The Daemon Configuration for [[Docker]] can be found at `/etc/docker/daemon.json`.
 
 # Default Address Pools

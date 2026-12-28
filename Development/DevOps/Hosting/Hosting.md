@@ -1,3 +1,9 @@
+---
+title: ""
+tags: []
+updated: 2026-12-28T13:33:25Z
+---
+
 General resources, applications and tools around self-hosting servers and infrastructure.
 
 # Applications
@@ -15,7 +21,7 @@ General resources, applications and tools around self-hosting servers and infras
 
 ## Others
 
-### [[Docker]]
+### [[Development/DevOps/Docker/docker-2]]
 
 - [Railway](https://railway.app/)
 - [Render](https://render.com/)

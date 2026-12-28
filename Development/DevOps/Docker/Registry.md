@@ -1,4 +1,10 @@
-Hosting a [[Docker]] Registry using [[Docker Compose]].
+---
+title: ""
+tags: []
+updated: 2026-12-28T13:33:25Z
+---
+
+Hosting a [[Development/DevOps/Docker/docker-2]] Registry using [[Docker Compose]].
 
 # Registry
 
