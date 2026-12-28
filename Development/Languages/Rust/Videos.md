@@ -1,3 +1,11 @@
+---
+title: "`Arc<[T]>` vs `Vec<T>`"
+tags: []
+related: [Rust]
+created: 2026-12-28T08:36:04Z
+updated: 2026-12-28T08:36:04Z
+---
+
 # `Arc<[T]>` vs `Vec<T>`
 
 [https://youtu.be/A4cKi7PTJSs](https://youtu.be/A4cKi7PTJSs)

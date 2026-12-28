@@ -1,3 +1,11 @@
+---
+title: tracing
+tags: []
+related: [Rust]
+created: 2026-12-28T08:48:13Z
+updated: 2026-12-28T08:48:13Z
+---
+
 Simple logging setup with [tracing](https://crates.io/crates/tracing) and [tracing-subscriber](https://crates.io/crates/tracing-subscriber).
 
 ```rust

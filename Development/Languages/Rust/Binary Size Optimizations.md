@@ -1,7 +1,10 @@
-
-
-
-
+---
+title: Binary Size Optimizations
+tags: []
+related: [Rust]
+created: 2026-12-28T08:47:39Z
+updated: 2026-12-28T08:47:39Z
+---
 
 panic_abort,2768
 full_lto,3012

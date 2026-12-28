@@ -1,3 +1,11 @@
+---
+title: rayon
+tags: []
+related: [Rust]
+created: 2026-12-28T08:48:07Z
+updated: 2026-12-28T08:48:07Z
+---
+
 Rayon is a data-parallelisation library which is extremely simple to use with iterators.
 
 - Crates.io: https://crates.io/crates/rayon
