@@ -3,7 +3,7 @@ title: Macros
 tags: []
 related: [Rust]
 created: 2026-12-28T08:48:01Z
-updated: 2026-12-28T08:48:01Z
+updated: 2026-12-28T22:10:43Z
 ---
 
 Book: [https://doc.rust-lang.org/book/ch19-06-macros.html](https://doc.rust-lang.org/book/ch19-06-macros.html)
